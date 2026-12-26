@@ -1,0 +1,862 @@
+\section{Which speaker supplied the reason?}
+
+A judge accepts a negotiated prison term. The written plea agreement
+explains how the parties reached that number. May a legal information
+system attribute that explanation to the judge?
+
+A system that answers yes can cite the agreement as support for a
+judicial finding even though the judge rejected its premise. One that
+always answers no can miss an express adoption. An audit must locate
+evidence for each speaker and specify what connects them. When a report
+can be wrong or a request can go unanswered, the curator also needs to
+know when to stop asking for corroboration.
+
+The key difficulty is overlap. A single wrong answer can put several
+checks in doubt. A procedure that rechecks the current minimum and
+forgets the old answer can repeat forever. Our policy keeps that
+answer. It can certify every source even when a false report remains
+among the current ones. We show that each completed replacement can
+be charged to a distinct reporting error across the entire audit.
+
+For one binary source and individual checks, the sharp bound without
+losses is already known for Boolean AND \cite[Observation 3]{Maharjan}.
+Our question is what overlapping reports buy beyond certifying each
+selected report separately. With three pair checks per speaker, one
+possible error and no losses, both procedures can adapt. Separate
+certification needs nine requests in the worst case. Seven are
+necessary and sufficient for the two source grades. We give the general
+gap, its sharp relative limit and a separate calculation for adoption.
+That calculation depends on what a curator permits a reference to prove.
+
+\subsection{Two questions from a sentencing dispute}
+
+In \emph{Freeman v. United States} the Justices considered a sentence
+under a binding plea agreement of the kind described by Federal Rule of
+Criminal Procedure 11(c)(1)(C). The dispute concerned the basis of the
+sentence for purposes of 18 U.S.C.\ \S\,3582(c)(2). The plurality
+focused on the sentencing court's use of the Guidelines
+\cite[529--30, 532--34]{Freeman}. Justice Sotomayor's concurrence in the
+judgment examined what the agreement itself established
+\cite[538--39, 542--43]{Freeman}.
+
+The disagreement concerns what a number can establish. The plurality
+described an independent assessment by the sentencing court
+\cite[530--31]{Freeman}. On Justice Sotomayor's reading of the agreement,
+the offense level and criminal history yielded 46 to 57 months.
+The bottom of that range plus a 60-month mandatory term accounted
+for the agreed 106 months \cite[542--43]{Freeman}. Chief Justice
+Roberts, dissenting, questioned what a numerical fit could show
+and raised the possibility that the parties and the court could
+use different ranges \cite[549--51]{Freeman}.
+
+Consider a curator given a range, the two component terms and their
+sum. A rubric allowing a documented derivation may credit the
+calculation. A rule requiring the speaker to explain the choice
+expressly may leave it unresolved on that excerpt. These are different
+coding decisions. They consume no reporting errors. The appellate
+opinions are evidence of the Justices' accounts. To code the parties'
+words or the sentencing judge's own explanation, an auditor must
+identify the corresponding plea or sentencing record. An excerpt
+cannot establish silence in the full record.
+
+We isolate two documentary questions from that historical difference.
+\emph{Hughes} subsequently addressed the role of the Guidelines in the
+framework the court used when imposing the sentence or accepting the
+agreement \cite[684--90]{Hughes}. The two questions are therefore
+unsuitable as rival statements of the current governing test.
+Nor do they settle the separate scope and discretionary issues identified
+in \emph{Dillon} \cite[826--27]{Dillon}. The audit makes no determination
+of eligibility, relief or unexpressed motivation.
+
+\subsection{An explicit link}
+
+Let $D$ record acceptance of the negotiated term. Let $P$ measure support
+for the parties' use of a specified range to explain the term, and $J$
+support for the judge's use of that range in explaining the decision.
+Let $I$ record an affirmative link by which the judge incorporates the
+parties' explanation as such. Under a narrow affirmative coding rule,
+the proposition that the judge adopted the parties' range explanation is
+\[
+  D \land (P=1)\land (J=1)\land I .
+\]
+For example, a judge can expressly adopt the reasoning of a named plea
+clause. A quotation, a citation or agreement on the number alone leaves
+the adoption question open.
+
+\begin{table}[t]
+\caption{Constructed records. All five judges accept the term.
+A dash means no affirmative evidence of incorporation. A question
+mark leaves the parties' account unresolved.}
+\label{tab:cards}
+\centering\small
+\begin{tabular}{@{}p{.64\linewidth}ccc@{}}
+\toprule
+Documentary evidence & $P$ & $J$ & $I$\\
+\midrule
+A. Full plea silent. Judge gives the range as the reason. &0&1&--\\
+\addlinespace
+B. Plea derives term. Judge expressly disclaims range reliance. &1&0&--\\
+\addlinespace
+C. Both explain the term by the range independently. &1&1&--\\
+\addlinespace
+D. Same as C, with judicial adoption of the plea's derivation. &1&1&Yes\\
+\addlinespace
+E. Plea missing. Judge gives a range explanation. &$?$&1&--\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cards} isolates what a stronger inference would assume.
+For any family of records, inferring adoption from acceptance and the
+parties' explanation throughout the family is valid exactly when
+\[
+ D\land(P=1)\ \Longrightarrow\ (J=1)\land I .
+\]
+This follows by conjunction introduction and elimination. Its use is
+diagnostic. Imposing just the judicial-reliance part would already remove
+B, while leaving C as a counterexample to adoption. Separating C from D
+requires evidence about incorporation. Obtaining the complete agreement
+could settle E. Repeating the judge's statement cannot.
+
+A legal presumption would supply a separate inference rule. For example,
+\emph{Wilson v. Sellers} gives a rebuttable basis for looking through an
+unexplained state merits disposition to an earlier reasoned decision in
+the specified federal habeas setting \cite[125--26, 132--33]{Wilson}. That
+rule does not establish a general equation between accepting a result
+and sharing its rationale.
+
+\subsection{What an auditor can request}
+
+Fix a candidate explanation in each source before requesting reports.
+Record its identifier, source version, proposed speaker, term, range,
+permitted arithmetic and the passage identifiers. If several passages
+are needed, record what links them. Bind every request for that source
+to the same candidate and rubric. A curator may check speaker identity
+($A$), whether the stated range is the target ($B$) and whether a range
+is used to explain the term ($C$). A missing source marker need not
+obscure the numbers. A range offered as background may be quite clear
+without doing any explanatory work.
+
+\paragraph{Why one candidate matters.}
+Suppose the file contains just the following three statements. Here
+the target speaker is the judge. Each row gives the truth values of
+the three checks on that statement.
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Statement & $A$ & $B$ & $C$\\
+\midrule
+Judge gives target as background & 1 & 1 & 0\\
+Judge explains with another range & 1 & 0 & 1\\
+Prosecutor explains with target & 0 & 1 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+A service that searches anew for each pair says yes to every pair.
+No candidate passes all three checks. Adding a fourth statement in
+which the judge explains the term by the target range changes that
+conclusion while leaving every pair answer intact. Even perfect
+repetition fails. Binding the evidence first prevents this change of
+witness. A negative result on one candidate leaves other explanations
+untested. To code silence, also log the scope of a complete search.
+
+Use grades $0 < {?} < 1$. A zero means the specified textual requirement
+fails on complete inspection or is affirmatively contradicted.
+A one requires affirmative evidence. Incomplete access or unresolved
+ambiguity, including uncertain links between passages, leaves a question mark. A single definite failure defeats the
+conjunction. If none fails but any is open, the conjunction stays open.
+A \emph{lost reply} communicates no grade. One may include $I$ in a
+stronger judicial checklist or record it separately. The two-source
+example recovers $P,J$ only. Reporting adoption from this pair alone
+would reproduce the error exposed by C and D.
+
+Suppose reviewers can check two fields in one appointment. The available
+combinations might be $AB,AC,BC$. Each report returns only the weakest
+grade among the requested checks. This can arise when a custodian
+discloses one attestation and retains the underlying passages.
+The service model is illustrative. Establishing a grading rule,
+prices and a defensible error budget for an institution would require
+separate evidence.
+The minimum implements the stated conjunction. A custodian can compute
+it by first recording each grade, returning zero if any fails, otherwise
+returning the open grade if any remains unresolved, and one otherwise.
+A sporadic departure from that computation consumes a substitution
+whenever the grade changes.
+
+\paragraph{Why the report rule matters.}
+With only the pair $AB$ available, records $(1,0)$ and $(1,1)$ have
+different minima. A service that always returns the maximum gives one
+forever in both worlds. A service sampling a uniformly random field
+independently on each call also cannot give a finite zero-error guarantee.
+For any cap $k$ the first record can produce $k$ ones with probability
+$2^{-k}$, as the second always does. This contrasts with one noiseless
+minimum report. If the service instead certifies that \emph{all} fields
+clear a specified threshold, a binary minimum is exactly one such bit.
+Thus the grading interface is a substantive assumption subject to audit,
+not a property deduced from a corpus or the behavior of a search engine.
+
+\section{The cost of reliable attribution}
+
+\subsection{Records, reports and prices}
+
+There are $q\geq 1$ sources. Source $j$ has a finite nonempty partially
+ordered set of fields $F_j$, disjoint from the others. A record assigns
+each field a value in a common finite chain $G$ with at least two grades.
+The labeling $g$ is isotone, meaning $x\preceq y$ implies $g(x)\leq
+g(y)$. For example, within one checklist, full support for adoption
+with a pinpoint reference may require support for adoption. The former
+is the lower field. Only impose such an order if the implication also
+respects the intermediate grades. With no such knowledge use an antichain.
+All isotone labelings, in every combination across sources, are allowed.
+
+The source grade is $m_j=\min_{x\in F_j}g(x)$. The usual target is
+the vector $m$. More generally let $T(m)$ be any function whose value
+at the all-top vector changes when any one component alone is lowered
+to bottom. Examples are full support everywhere or disagreement of two
+source grades. This sensitivity condition concerns extreme inputs.
+A policy must still answer correctly on every input.
+
+A \emph{panel} is a named nonempty subset $B$ of a single $F_j$ drawn
+from a given finite menu. Its honest report is $\min_{x\in B}g(x)$.
+It returns no location. Each invocation costs one. The menu fixes the
+permitted bundles in advance, including any overlapping scopes. In the
+renewable model each invocation obtains a fresh report.
+
+The record is fixed before play. After seeing any request and the full
+history, an adversary may return the true grade, substitute another
+grade, or mark the reply as lost. It may substitute at most $t$ times
+and lose at most $e$ replies in the \emph{entire interaction}, for
+nonnegative integers $t,e$. The same ID can yield conflicting reports.
+Each false return consumes a unit. We require no distribution or
+probabilistic independence. A fixed batch buys every selected report.
+An adaptive policy may decide what to buy and when to stop from the
+history. We minimize worst-case attempts over deterministic policies
+correct on all allowed records and replies. Randomization under a
+hard cap and correctness for every random tape cannot improve this
+cost, as fixing one tape gives a deterministic policy.
+
+\subsection{From fields to a cover}
+
+Call a field minimal if it has no strict predecessor. Write $M$ for the
+set of such fields across sources. For integer $r\geq 1$ define
+\[
+ C(r)=\min\left\{\sum_B x_B:\ x_B\in\mathbb{Z}_{\geq 0},\
+          \sum_{B\ni f}x_B\geq r\ \text{for each } f\in M\right\}.
+\]
+Every occurrence of a panel contributes just one to the price. The
+value is infinite if the constraints are infeasible. A minimal field
+missing from the menu can be lowered alone without any observable
+change on an otherwise all-top record, making the task impossible.
+We assume coverage in the following result.
+
+\paragraph{Theorem 1 (renewable reports).}
+The exact optimal costs are
+\begin{align}
+ B^*&= C(2t+e+1) &&\text{for a fixed batch}, \label{eq:batch}\\
+ A^*&= C(t+1)+t+e &&\text{for adaptation}. \label{eq:adapt}
+\end{align}
+In fact, starting with any $(t+1)$-cover, the adaptive policy below
+uses at most its size plus the \emph{actual} number of substitutions
+and losses. The surcharge is paid once across all sources.
+
+\paragraph{Proof of the batch formula.}
+Descending from a minimizer in a finite poset reaches a minimal field
+of the same grade. Every panel containing it witnesses that minimum.
+
+Consider any fixed batch and let $d$ be the fewest occurrences covering
+a minimal field. The least Hamming distance between honest response
+strings with different targets is exactly $d$. For any such pair,
+some source has different minima. On the side with the lower minimum,
+choose a minimal field attaining it. All panels hitting this field give
+the lower value on that side and at least the higher value on the other.
+For equality, take the all-top record and lower just one least covered
+minimal field to bottom. This is isotone, changes the target and alters
+precisely those $d$ positions. Ties in coverage do not affect the pair.
+
+Two honest strings can yield one received string exactly when their
+distance is at most $2t+e$. Every difference must be erased or charged
+to a substitution on at least one side. Conversely, erase up to $e$
+differences and split the remaining at most $2t$ into two sets of size
+at most $t$, copying the first string on one set and the second on the
+other. This proves necessity. For sufficiency, a $(2t+e+1)$-cover
+leaves at least $t+1$ honest witnesses of each minimum. At most $t$
+returns can be lower. Rank $t+1$ in increasing order of the nonlost
+grades for each source therefore recovers $m_j$.
+
+\paragraph{Adaptive necessity.}
+Fix any deterministic policy. For the proof pad an early leaf with
+ignored queries. Write $a=C(t+1)$. Before play, compute the path of
+the policy on $e$ losses and $a-1$ top replies. Among the last $a-1$
+requests some minimal field $f$ occurs at most $t$ times, since
+otherwise they form a cheaper $(t+1)$-cover. Fix the all-top record
+$w_0$ and the record $w_1$ with only $f$ lowered. Extend the scripted
+path by $t$ honest responses under $w_1$, recomputing the next query
+after each response.
+
+The same script can now be played against either fixed record. Induct
+on the length of the observed prefix. The empty histories agree. With
+identical prefixes the policy asks the very same next ID, so the next
+scripted answer extends both histories identically. On $w_1$ only the
+at most $t$ prefix hits on $f$ need substitution. On $w_0$ only the
+$t$ suffix replies can need substitution. Repeated IDs are allowed and
+each mismatch is charged separately. Both records pay $e$ losses.
+Their targets differ after $e+a-1+t$ calls with identical observations.
+A correct policy needs another call. The policy need never identify $f$.
+
+\subsection{A policy that remembers past answers}
+
+\input{auditfig.tex}
+
+Fill one slot for each occurrence in a $(t+1)$-cover. A slot retains
+its panel ID for the duration of the audit. Retry a lost reply without
+updating any grades. Work in a fixed source order. For each source keep
+the current answer of every slot and the entire history of returned
+grades for that source. Set
+\[
+ L=\min(\text{current grades}),\qquad
+ U=\text{historical grade at rank }t+1.
+\]
+If $L=U$, record that value and finish this source. Otherwise ask again
+for a slot attaining $L$, breaking ties by slot number. Append the new
+grade to history, replace the slot and repeat.
+
+Let $m$ be this source's true minimum. At least one of the $t+1$ current
+witness slots is honest, so $L\leq m$. At most $t$ historical returns
+are below $m$, so $m\leq U$. This proves correctness at stopping.
+Figure~\ref{fig:renew} shows why past answers matter. More simply, take
+two slots of truth zero with reports $1,0$ at $t=1$. Computing the upper
+rank on current slots alone would renew the zero forever. Retaining
+both zeros after one renewal settles the issue.
+
+\paragraph{Progress and cost.}
+Let $h$ count historical returns at most $m$ for this source. Define
+\[
+ D=\max(0,t+1-h),\qquad
+ S=\#\{\text{slots understating their own truth}\}.
+\]
+Use $\Phi=D+S$ for analysis only. Initially $D$ is at most the number
+of inflated witnesses. Indeed if $u$ of a chosen $t+1$ witnesses are
+inflated, $h\geq t+1-u$. Understatements are disjoint errors. Initial
+$\Phi$, summed over sources, is thus bounded by the initial number of
+substitutions.
+
+For one completed renewal let $x=L$ be the evicted grade, $p$ its
+panel truth and $y$ the incoming grade. Put $b=1$ if $y\ne p$ and zero
+otherwise. We have $x\leq m\leq p$. Historical counts never decrease.
+If $x<p$, removing that understatement reduces $S$ by one before
+insertion adds at most $b$. Otherwise $x=p=m$. The guard $L<U$
+then gives $h\leq t$. If $y\leq m$, $D$ drops by one and $S$ gains at
+most $b$. If $y>m$, both counts stay fixed and $b=1$. In every case
+\[
+                  1+\Phi_{\rm after}\leq \Phi_{\rm before}+b .
+\]
+Let $V$ be the sum over sources. Other sources are unchanged. Summing
+over any prefix of $N$ completed renewals gives
+\[
+ N+V_{\rm end}\leq V_{\rm start}+\sum b
+       \leq \text{total substitutions so far}.
+\]
+Nonnegativity bounds $N$ even when successive reports on the same slot
+are false. A loss leaves the state unchanged and costs one extra attempt.
+Equivalently, after initialization take $V$ plus the numbers of
+\emph{unused} substitutions and losses. This natural number starts at
+most $t+e$. It drops on a loss, on an honest renewal, and even when a
+new substitution offsets the drop in $V$. It cannot decrease infinitely.
+In particular, repeatedly switching a slot's answer away from its fixed
+truth requires a fresh debit every time. At $t=3$ with four witness
+slots of truth one, start with reports $0,1,1,1$. Renew the first slot
+to get $0,0,1$ in succession. The potential stays at one twice before
+falling to zero, but the sum with remaining allowances runs $3,2,1,0$.
+Taking a cheapest cover proves~\eqref{eq:adapt} and completes the proof.
+
+\paragraph{Corollary (saving across sources).}
+Adaptation saves at least $(q-1)(t+e)$ calls. Delete any $t+e$ occurrences
+per source from an optimal batch. The remaining panels cover every
+minimal field at least $t+1$ times. Hence $B^*\geq C(t+1)+q(t+e)$.
+Equality in the saving holds whenever each source has a full-list
+panel, since then $C(r)=qr$. With one source the saving may be zero.
+Overlap can yield a strict gain even there.
+\subsection{How much does overlap buy?}
+
+Choose a cheapest ordinary cover. For each selected panel, ask until
+some grade occurs $t+1$ times, then move on. Only the true grade can
+reach this count. Every other returned grade costs a substitution.
+An adversary can spend all errors and losses on the last panel before
+giving its $t+1$ truthful replies. Thus the exact worst case for this
+particular adaptive strategy is
+\[
+ A_{\rm sep}=(t+1)C(1)+t+e .
+\]
+It certifies every selected panel even when another strategy could
+already decide the target. The advantage of our policy on the same
+menu is precisely $(t+1)C(1)-C(t+1)$. This vanishes for disjoint
+singleton panels. It can grow without bound for any fixed $t>0$.
+
+\paragraph{Sharp relative bound.}
+For fixed $t,e$, the supremum of $A_{\rm sep}/A^*$ over covered
+renewable menus is $t+1$. The upper bound follows from
+$C(t+1)\ge C(1)$. Put $k=t+1$ and take the fields of one binary
+antichain to be the $k$-subsets of $m\ge k$ indices. Panel $i$
+checks exactly the subsets containing $i$. For $1\le r\le k$,
+\[
+ C(r)=m-k+r .
+\]
+Indeed the $k$ smallest panel multiplicities sum to at least $r$.
+The $k$th smallest is positive, so each of the remaining $m-k$ costs
+at least one. Conversely, taking any $m-k+r$ distinct panels leaves
+only $k-r$ indices unchosen. Every field is hit at least $r$ times.
+The additive saving is $t(m-k)$ and the ratio tends to $k$ as $m$
+grows. For $t=1,e=0$ and 1,000 panels the costs are 1,999 and 1,001.
+This comparison concerns the specified certification procedure.
+It is no lower bound on all policies using a particular ordinary cover.
+
+\section{When fresh reports run out}
+
+In the finite model each named panel can be requested only once, even
+if the reply is lost. Distinct IDs may have the same scope. A separate
+reserve of $t+e$ additional IDs of identical scope per scheduled slot
+suffices to simulate the renewable policy. It can never need more than
+$t+e$ attempts beyond the initial schedule. This reserve is sufficient
+and can be excessive.
+
+\paragraph{Proposition 2 (feasibility and price of scarcity).}
+A finite menu is feasible exactly when each minimal field occurs at least
+$2t+e+1$ times. The batch optimum is~\eqref{eq:batch} with $x_B\leq1$
+per ID. For every fixed $t\geq 1$ and $e=0$, restricting supply can
+increase the adaptive optimum by an arbitrarily large factor.
+
+\paragraph{Proof.}
+Buying the whole inventory allows simulation of any adaptive policy.
+Just reveal purchased answers as requested. Every such subsequence obeys
+the budgets. The batch distance criterion therefore gives both directions
+of feasibility and the constrained batch formula.
+
+For one binary source with $n$ incomparable fields, offer $2t$ tests
+of the entire source and one singleton per field. Asking all $2t+n$
+suffices. To see that every policy can be forced to do so, reply low
+on the first $t$ pooled tests, high on all other tests. After $k$ pooled
+calls the all-high world has spent $\min(k,t)$ errors. A world with
+only field $x$ low has spent
+\[
+       \max(0,k-t)+\mathbf{1}\{\text{singleton }x\text{ asked}\}.
+\]
+For $k<2t$ this is at most $t$ for every $x$. At $k=2t$ it is still
+at most $t$ for any unasked $x$. Thus every proper prefix permits
+opposite answers. The adversary can fix the all-high world throughout.
+With renewal, repeating a pooled test costs exactly $2t+1$.
+
+\subsection{Exact design under a single error}
+
+Even if some menus force exhaustion, others allow useful branching.
+We give an exact optimization that needs only the all-positive path and
+one contingency per position. Consider one binary source with arbitrary
+incomparable fields, one substitution and no losses. A positive answer
+means that every field in that panel passes.
+
+\paragraph{Theorem 3 (one binary antichain, one use).}
+Here $t=1$ and $e=0$. Order refers to the sequence of requests.
+Fields have no order constraints. Consider every sequence of distinct IDs $B_1,\ldots,B_k$
+covering each field at least twice. For position $i$ define $s_i$ as
+the fewest IDs unused through $i$ which, \emph{together with the
+positive panels before $i$}, meet the following demands:
+\[
+  r_i(f)=
+  \begin{cases}
+    2 & f\in B_i,\\
+    1 & f\notin B_i.
+  \end{cases}
+\]
+The test at $i$ contributes nothing to these demands. The planned
+tail may be rearranged. The minimax cost is
+\[
+ \min_{(B_1,\ldots,B_k)}\,\max\{ k,\ \max_{1\leq i\leq k}(i+s_i)\}.
+\]
+An infeasible minimum has value infinity.
+
+\paragraph{Proof.}
+On the all-positive path every field must appear twice to exclude
+its sole failure with one false high. After a first negative at $i$,
+follow the all-positive continuation. Full support remains possible
+with the error at $i$. To exclude a single failing field inside $B_i$,
+two positive reports hitting it are necessary, since the negative
+would be truthful. For a field outside $B_i$ the negative has already
+used the error, so one positive hit is necessary. This proves the
+lower bound for any decision tree.
+
+Conversely run the chosen sequence up to the first negative, then a
+minimum suffix meeting the demands. A second negative immediately
+excludes full support. Otherwise any failing set meeting $B_i$ would
+contradict two positives on one inside field. A nonempty failing set
+disjoint from $B_i$ would contradict the negative and at least one
+positive. Return full support when the positive continuation finishes,
+including an empty continuation. This covers all failing sets.
+
+\paragraph{Six reports or five.}
+Offer $AB,AC,BC,A,B,C$ once each. A fixed plan needs all six to hit
+each field three times. Ask the three pairs in order until a negative.
+After a first negative on $AB$, ask $AC,BC,A,B$. After one on $AC$,
+ask $BC,A,C$. After one on $BC$, ask $B,C$. Stop on a second negative
+and report failure, otherwise certify at the end. The demands above
+hold on all three branches. Five calls suffice.
+
+For a four-call policy, first double coverage on the positive path
+would occur at call three or four. At four, a first negative there
+leaves some inside field with only one earlier positive and no call
+left. At three, all three calls must be pairs. A first negative on
+the initial pair requires both remaining pairs and both singletons
+of its members. That takes five calls. Thus five is optimal.
+
+\subsection{Two further limits}
+
+\paragraph{Links across speakers.}
+Our lower-bound proofs use the all-top record and each isolated
+minimal-field failure. Keeping these witnesses suffices. They need
+not all be present for the formulas to hold. For instance, force two
+binary fields to agree and offer just their joint panel. The cost in
+either mode remains $2t+e+1$ by the single-bit case. A rule imposing $P=1\Rightarrow J=1$ can remove
+one of them. A larger family shows the cost consequence. Take $n$
+binary singleton sources with nondecreasing grades and no faults. There
+are $n+1$ possible vectors, indexed by the cut between zeros and ones.
+A fixed batch needs every source, since two adjacent cuts differ at
+only one source. An adaptive policy bisects the possible cuts by asking a
+middle source. It uses $\lceil\log_2(n+1)\rceil$ calls, optimal by the
+number of binary leaves. With three sources two calls replace three.
+The reduction comes from excluding records. Treating an unsupported
+implication as free information would give a misleading budget.
+
+\paragraph{A faulty upstream copy.}
+An original silent about a required link and a copy that systematically
+drops the link can yield identical answers to every request. If the
+target is support in the original, no amount of rereading that copy
+can distinguish the two worlds. A loss budget also cannot repair an
+unavailable source. In that case an honest $?$ may itself be the
+correct answer. Likewise, one permanently corrupt channel can make
+a single bit unobservable. A channel stuck at zero on truth one
+mimics honest zeros forever. With just one wrong occurrence instead,
+three calls settle that bit in the absence of losses.
+
+\section{Worked audit and independent checks}
+
+Call the three pair panels $AB,AC,BC$ on one speaker's incomparable
+fields a triangle. Two triangles use disjoint fields. Each pair call
+contributes two incidences, so covering three fields $r$ times needs
+at least $\lceil 3r/2\rceil$ calls. Taking each pair once covers two
+layers. Two additional pairs cover an odd final layer. This attains
+the bound. The fixed and adaptive costs for $P,J$ now follow without
+fitting any data.
+
+\begin{table}[t]
+\caption{Worst-case calls with one substitution. Repeat buys
+$2t+e+1$ copies of an ordinary minimum cover. Fixed is the best
+batch. The last two columns are adaptive. Sep.\ certifies each selected
+panel. Joint is optimal for the source grades.}
+\label{tab:cost}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Menu & $e$ & Repeat & Fixed & Sep. & Joint\\
+\midrule
+Two whole sources & 0 & 6 & 6 & 5 & 5\\
+Four singletons & 0 & 12 & 12 & 9 & 9\\
+One triangle & 0 & 6 & 5 & 5 & 4\\
+Two triangles & 0 & 12 & 10 & 9 & 7\\
+Two triangles & 1 & 16 & 12 & 10 & 8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For two triangles without losses, Table~\ref{tab:cost} separates three
+comparisons. Choosing multiplicities jointly reduces a repeated fixed
+plan from twelve to ten. Adapting reduces the best fixed cost of ten
+to seven. Comparing the two adaptive procedures isolates a saving of
+two calls, from nine to seven.
+
+For instance, take Figure~\ref{fig:renew}
+as the parties' audit and three truthful positive pair reports as the
+judge's. The first six returns leave one uncertain source. Renewing
+$BC$ there settles the pair at $(0,1)$. No repeat on the judge's side
+is needed. If the initial $BC$ request goes unanswered, retrying that
+request adds one call. An honest question mark instead of an erasure
+would participate in the rank calculation like any other grade.
+
+\subsection{What does adoption cost?}
+
+Hold acceptance fixed at $D=1$. Use the two binary triangles and
+allow one substitution overall, with no losses. Now ask whether
+$P=J=I=1$. When available, the link report is a separate renewable
+binary test. Let it attest that the judge expressly adopted a named
+plea clause. Which other checks can such an attestation discharge?
+
+\begin{table}[t]
+\caption{Deciding adoption. Each row permits every assignment of
+the six fields and link consistent with its rule. The last two rows
+are alternative coding rules.}
+\label{tab:link}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Information about $I$ & Fixed & Adaptive\\
+\midrule
+Hidden, unrestricted & $\infty$ & $\infty$\\
+Observable, unrestricted & 13 & 9\\
+Observable, $P\land I\Rightarrow J$ & 8 & 6\\
+Observable, $I\Rightarrow P\land J$ & 3 & 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Cards C and D agree on every pair but differ in adoption. With no
+link report their honest histories coincide forever. For the first
+observable rule, score the clause's contents and the judge's own
+explanation independently of the act of incorporation. An adoption
+of the named clause need not describe its contents. The link then
+adds a singleton source to the two triangles. For this conjunction
+$C(r)=2\lceil 3r/2\rceil+r$. Thus $C(3)=13$ and $C(2)+1=9$. The
+adaptive plan fills six pair slots and two link slots, renewing at
+most once across all three sources.
+
+Under the next rule, credit the judge with the plea's explanation
+when its contents pass and the judge adopts it. Then $P$ and $I$
+suffice, so one triangle and a singleton give eight and six.
+For necessity restrict to records with all judicial fields high.
+Such records allow all remaining assignments. Judicial reports can
+be simulated truthfully for free, leaving the same lower bound.
+Requiring $I$ alone to imply $J$ also gives eight and six by the same
+argument. Finally, if the link certifies the contents and both
+attributions, $I$ decides adoption. Fix both triples high for the
+matching single-bit lower bound. Table~\ref{tab:link} thus prices the
+meaning assigned to a report. No implication here is a rule of law.
+
+\paragraph{Corollary (common positive replies).}
+More generally, take a nonconstant binary decision on a finite record
+family with a finite menu of renewable tests over a finite alphabet.
+All positive records must give the same honest answer vector $c$.
+For negative record $w$, let $S(w)$ contain the IDs whose honest
+answers differ from $c$. An empty $S(w)$ makes the decision impossible
+even without noise. Otherwise let $H(r)$ be the minimum size of a
+multiset of IDs hitting each $S(w)$ at least $r$ times. The exact
+fixed and adaptive costs under the same fault model are
+\[
+ H(2t+e+1) \qquad\text{and}\qquad H(t+1)+t+e .
+\]
+
+\paragraph{Proof.}
+Recode a return as one if it matches the reference at that ID and
+zero otherwise. Each substitution corrupts at most one recoded bit.
+Preserve losses. Create one binary field for each distinct set $S(w)$,
+putting it in exactly the panels named by that set. Drop empty panels.
+The all-high record models a positive. Lowering only the field for
+$S(w)$ reproduces every recoded answer of $w$. The one-source policy
+of Theorem~1 works on the unrestricted binary records and hence on
+this subfamily. Its minimum gives the decision.
+
+For necessity work in the original alphabet. Batch distance from a
+positive to $w$ is exactly the number of hits on $S(w)$. Adaptively
+script $e$ losses and $H(t+1)-1$ replies from $c$. Some negative is
+hit at most $t$ times. Append $t$ of its truthful responses, following
+the policy. As in Theorem~1, both records can be fixed before play.
+The negative pays only for the prefix mismatches, the positive only
+for suffix mismatches. This proves the lower bounds even when a
+mismatch conveys more information than a single bit.
+
+The corollary certifies a decision. It need not recover the grades.
+The common positive matters. With positive patterns $11,00$ and
+negative $10$, comparing only with $11$ suggests one noiseless test.
+Either first test leaves a positive tied with the negative on some
+answer, so both tests are necessary.
+
+\subsection{An independent decision-tree calculation}
+
+We challenged the formulas on finite response tables. Each row of such
+a table is a hidden record, with one honest answer per ID and an output
+class. For batches, enumerate choices by size and test the distance
+between \emph{all} pairs with unequal outputs. For adaptation keep the
+surviving rows with their exact discrepancy counts, remaining erasures
+and available IDs. Each grade increments the discrepancy count of every
+disagreeing row, dropping those above $t$. A loss consumes one erasure.
+An inventory action also retires its ID.
+
+A state is solvable at depth zero exactly when at most one output remains.
+At positive depth an unresolved state is solvable if some allowed query
+has a solvable subtree one level shallower for every feasible response.
+This follows by taking the root of a successful tree or joining successful
+subtrees. We memoize these states and search upward from zero to a feasible
+batch depth. No cover formula, proposed strategy or assumed optimal
+adversary enters this search. The computation can be exponential.
+For $W$ records each row has $t+2$ possible statuses, counting deletion.
+With $n$ IDs and depth cap $b$, there are at most
+$(t+2)^W(e+1)(b+1)2^n$ memoization keys. Omit $2^n$ for renewal.
+Each key has at most $n(|G|+1)$ candidate query and response pairs.
+Batch enumeration can itself visit all subsets for one use or
+$\binom{n+b}{b}$ multisets through size $b$ for renewal.
+The theory also separates cost from planning time. Computing $C(1)$
+already includes set cover by making the universe an antichain and
+using the available sets as panels.
+
+\begin{table}[t]
+\caption{Exhaustive small menus at $t=1,e=0$. Gain counts menus
+with strictly fewer adaptive than fixed calls. Feasibility requires
+an answer for every legal history.}
+\label{tab:verify}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Menu family & Tested & Feasible & Gain\\
+\midrule
+Distinct scopes, renewable & 115 & 115 & 46\\
+Same scopes, one use & 115 & 15 & 1\\
+Two fields, multiplicities 0--3 & 63 & 30 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:verify} includes every covering family of nonempty
+subsets of one to three labeled, incomparable binary fields. The counts
+by size are 1, 5 and 109 by inclusion--exclusion over missing fields.
+For the one-use cases a separate check enumerated the actual received
+binary strings with up to one flip. Only the three singletons plus the
+three pairs among the 115 simple stocks gave a strict saving, from six
+to five. The multiplicity grid independently varies the counts of
+both singletons and their pair, excluding empty stock.
+
+Against separate adaptive certification, the 115 renewable menus
+give just eight strict gains, each of one call, and 107 ties. The
+eight offer all pairs, no triple and any subset of singletons on
+three fields. The 46 gains in Table~\ref{tab:verify} use the fixed
+batch as comparator.
+
+The original instance table has 319 data rows. These correspond to 313
+distinct input tuples in the recorded panel order, since six recur across
+families. There are 188 finite-stock rows (55 feasible), five linked
+chains (all feasible) and 126 independent renewable rows (125 feasible).
+The resulting 185 feasible and 134 infeasible classifications and costs
+agreed with the formulas in their respective regimes. Of the finite
+rows, 183 test Theorem~3, including infeasible menus. The other five
+test the scarcity construction at $t=2$. The ternary and within-list
+order checks concern the renewable result. These are constructed
+verification counts without a sampling interpretation.
+
+For just the 125 feasible independent renewable rows, a separate path
+table records every permitted response path of the
+implemented policy on a selected optimal cover. A separate verifier
+using only the saved tables checked 61,238 world-specific history
+prefixes, including 20,928 terminal paths. It checked that all legal
+responses occur, identical observed histories imply the same action
+across worlds, and the answer and depth bounds hold. The ternary
+triangle alone with $t=2,e=1$ accounts for 10,672 terminal paths.
+
+A second table checks the adaptive comparison and adoption rules.
+For the decision corollary, take three binary IDs with reference $111$
+or two ternary IDs with reference $20$. Use every nonempty family
+of remaining answer vectors as negatives, at $(t,e)$ equal to
+$(0,0),(1,0),(1,1),(2,0),(2,1)$. Full-alphabet search agreed with
+the covering predictions in all $127\cdot5=635$ binary and
+$255\cdot5=1{,}275$ ternary cases. These comparisons use the same
+tree solver. They check examples and do not establish the general
+theorem.
+
+The accompanying Lean files check 40 results. These include the
+attribution premise, report-count bounds, renewal arithmetic, strict
+descent and construction of the shared online transcript given the
+cover deficiency. The poset reduction, connection of the accounting
+model to the policy, and finite-stock argument are supplied by the
+proofs here. The Python implementation is tested separately.
+\section{Relation to earlier work}
+
+\paragraph{Legal attribution.}
+Walker, Bagheri and Lauria identify the problem of distinguishing
+reports of a proposition from reliance on it in legal discourse
+\cite{Walker}. Valvoda, Ray and Satoh distinguish agreement on an
+order, agreement with reasons and acknowledgment in House of Lords
+opinions \cite[Table 1]{Valvoda}. Acceptance $D$ parallels agreement
+on the result. Our $I$ asks about a particular reason. Acknowledgment
+alone does not supply it. Here the agreement and the judge are
+different kinds of sources, and we price the evidence needed for a
+specific attribution. A reason-based account of precedent such as Horty and
+Bench-Capon's uses a representation of the reasons in an earlier
+decision \cite{Horty}. We ask what can be certified about a specified
+speaker before that representation is used. Paragraph-level rationale
+extraction \cite{Chalkidis} and work comparing explanations of outcome
+classifiers with legal expert judgments \cite{Namazov} raise a separate
+measurement question. Accurate transmission of a code is compatible
+with systematic misinterpretation at the coding stage.
+
+\paragraph{Fault-tolerant decision trees.}
+In the bounded-fault model of Kenyon and Yao \cite{Kenyon,Maharjan},
+Maharjan and Watson \cite[Lemma 2 and Observation 3]{Maharjan} give
+an adaptive upper bound $(t+1)D(f)+t$, where $D(f)$ is ordinary
+deterministic query complexity, and prove equality for AND. For $n$
+binary incomparable fields, one source, singleton reports and no
+losses, $C(r)=nr$ and Theorem~1 recovers exactly that equality.
+The all-ones adversary and additive charge are familiar. The new step
+is to attain $C(t+1)$ in place of $(t+1)C(1)$ before the charge,
+even for several ordered minima and with flagged losses. The policy
+can stop without correcting every false panel.
+
+\paragraph{Noisy search.}
+A binary panel with the bit reversed is a disjunctive group test.
+Standard sparse recovery asks which items fail
+\cite{Aldridge,Scarlett}. Even identifying one failure can be impossible
+here. With only a whole-source test, failures of either of two fields
+produce the same replies forever, while the source minimum still costs
+exactly $2t+e+1$ calls. Tropical group testing also returns a pool
+minimum \cite{Tropical}. Its small-error recovery algorithms seek
+item information with a probability of error. We certify source
+grades with zero error on a prescribed menu under a hard fault cap.
+Restricted Rényi--Ulam search instead locates
+a hidden element under lies \cite{Fraknoi}. We allow an arbitrary
+number of failures and require source grades. Work on stochastic
+Boolean function evaluation studies expected testing costs under input
+distributions \cite{Hellerstein}. Our batch pays for its entire plan
+and we impose a hard worst-case budget.
+
+\paragraph{Interactive coverage.}
+Guillory and Bilmes \cite[Lemma 1 and Theorem 1]{Guillory} model
+thresholded inconsistency and give a logarithmic approximation under
+submodularity. In the absence of losses, index fresh copies separately,
+take a hypothesis for each record and count disagreements up to $t+1$.
+This recovers the version space used by our exact search. Recovering
+the entire record would be stronger than the required answer. Yuan
+and Tang \cite{Yuan} give a worst-case greedy approximation under
+diminishing returns and related conditions. The direct binary utility
+of having certified the target fails worst-case diminishing returns.
+For one bit and one possible error, a third copy read alone guarantees
+no gain. After reports zero and one its worst gain is one, since
+either answer settles the bit. This example concerns that utility only.
+The contribution here is an exact reduction to panel multiplicities
+and a policy attaining it under the specified oracle.
+
+\section{Limits and implications}
+
+The largest practical uncertainty is whether a proposed service can
+honor the reporting contract. A difficult passage can induce a shared
+mistake across reviewers. A bundle may cost much more than a singleton.
+A custodian might report the strongest evidence in a file instead of
+the weakest required condition. Each changes a premise. A guaranteed
+call count cannot establish grading accuracy, reading time, a legal
+standard or the value of a search engine.
+
+A curator applying the result should bind the passages to a candidate,
+record the scope of any incorporation, separate the source records, retain
+a grade for unresolved evidence, specify which reports are genuinely
+renewable and justify the error allowance. If these cannot be established,
+the useful result may be a failure of identification. For the judge
+and the agreement, no amount of reliable repetition of the two range
+links will supply the missing fact of incorporation. That requires a
+different question.
+
+\paragraph{Reproducibility and use of generative AI.}
+The replication materials include editable text and figure sources,
+the instance and path tables, Python generators and independent checks,
+and Lean proofs. They use constructed records only. OpenAI Codex
+developed the analysis, drafted and revised the manuscript, and wrote
+the proofs, code and figure source. Google Gemma 3 and Alibaba Qwen3.5
+provided automated critiques. A separate technical review suggested
+the adaptive comparison, the passage and adoption examples and the
+binary version of the decision corollary, and supplied an additional
+solver check. The archived verification uses the accompanying code.
+The generative tools were not research subjects.
+The mathematical results rest on the stated arguments and reproducible
+checks.

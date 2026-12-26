@@ -1,0 +1,134 @@
+{
+  "archive": null,
+  "commands": [
+    [
+      "replay.py"
+    ]
+  ],
+  "directory": "replication",
+  "files": {
+    "CITATION.cff": {
+      "bytes": 422,
+      "sha256": "f9fac357ff2849943229929628963c9c017ce397ec8a5fa4063a84cb820e601c"
+    },
+    "LICENSE": {
+      "bytes": 1090,
+      "sha256": "2de4683f82024b0961c3ac35712a660e23d21947159bdf820cb29a247205b50d"
+    },
+    "NOTICE.md": {
+      "bytes": 1523,
+      "sha256": "b9ee155ee7e1ea6aeeb2159db75b4838fba8802f1a6c9dc73f930cf072a68a07"
+    },
+    "README.md": {
+      "bytes": 4703,
+      "sha256": "83b48c2ecd8e923b4df05f8c69b3e043cd965e4797cfbeb09138ada427af87f3"
+    },
+    "RELEASE.md": {
+      "bytes": 742,
+      "sha256": "3125eabee2fb4a9e686389195579e1adfe0c9bbe9d9dc66185c3d7c74c6cd7e0"
+    },
+    "checks.py": {
+      "bytes": 2915,
+      "sha256": "e498fb0dea4ebf0e881e0a624a07741c2b76b61200c1ac2b74f68f88bffc2539"
+    },
+    "replication/claims.csv": {
+      "bytes": 3726,
+      "sha256": "6e0532f74b7c3ac57510ff8d5f92f83ab1a29d65aa550e68d451ebdcabf687eb"
+    },
+    "replication/code/audit_log.py": {
+      "bytes": 2846,
+      "sha256": "495903c47537fd25b510c54d21150bd3f8174a49848aa988ddfd372b87770602"
+    },
+    "replication/code/cases.csv": {
+      "bytes": 16136,
+      "sha256": "ee457f856921e457e876da3cb709fba4d52b1562cab4d222e89b6a692d699afa"
+    },
+    "replication/code/check.py": {
+      "bytes": 6599,
+      "sha256": "1b62da0b568c7f03397d6aa8833c6972261a49e0742ed004719d80776e904b49"
+    },
+    "replication/code/extensions.csv": {
+      "bytes": 48990,
+      "sha256": "eec750593d29980e9059e86ddc48a3de19c04e444a63badc9ccb9d3da1ef70d9"
+    },
+    "replication/code/extensions.py": {
+      "bytes": 6058,
+      "sha256": "37cf6908283759444b59c88652377b550c8a2b4087b7663e20b1ff216a48e6ec"
+    },
+    "replication/code/optimum.py": {
+      "bytes": 2843,
+      "sha256": "c6b8d77dbb6acd3589cc2cbde70eb89b761d51a35ef2639d455f4b3532623b6f"
+    },
+    "replication/code/panels.py": {
+      "bytes": 2667,
+      "sha256": "e5e54c09a5ddd98f8ad2120befc94df8f17fb5967a5cfd067b1605ef28cc8a9f"
+    },
+    "replication/code/paths.csv": {
+      "bytes": 587017,
+      "sha256": "db408c120aa67ebedd6e8526a21be904ff860fc40dce3d27ab02db908425c7e5"
+    },
+    "replication/code/paths.py": {
+      "bytes": 2880,
+      "sha256": "d255bf40a1a8d736a19dec10d76929bdf92e58016e0fba31dc303677739fce7d"
+    },
+    "replication/code/populations.py": {
+      "bytes": 1436,
+      "sha256": "a06f4d525741403ea8ad48f4016b68cc7ff9f7efb38569b2efc6c0840f6390f6"
+    },
+    "replication/code/regimes.py": {
+      "bytes": 1482,
+      "sha256": "31ffc00134560bf74570296e765be8e7b90762e237e50f6105ac4ac769e98c12"
+    },
+    "replication/code/verify_counts.py": {
+      "bytes": 1656,
+      "sha256": "901be0734456ba7afc331460b79e56597b0f0f902f085282888af72110844d41"
+    },
+    "replication/disclosure.md": {
+      "bytes": 1636,
+      "sha256": "a876dc8dac53db24207363de66a6bb451e43f7ec0a9cdb2074f636d2b541c247"
+    },
+    "replication/manuscript/abstract.tex": {
+      "bytes": 1134,
+      "sha256": "0e16c9b8b75f3525923ea33900badad9729116b0032d21063bf1c282996bb7d1"
+    },
+    "replication/manuscript/auditfig.tex": {
+      "bytes": 1359,
+      "sha256": "8ff66b98ad374b93b7fe9a1e42aab60a35dc52a94f486bd7dd804de6656e12c9"
+    },
+    "replication/manuscript/body.tex": {
+      "bytes": 44366,
+      "sha256": "c7773e3e9eff77be768b37453afea1e6990655e56bfc56d3c6a6703e1894ea96"
+    },
+    "replication/manuscript/neutral.pdf": {
+      "bytes": 129543,
+      "sha256": "e9ba24bb8f15136e08a8c0660c112c0da4d3aef5efccce7925741260cad0d581"
+    },
+    "replication/manuscript/neutral.tex": {
+      "bytes": 1263,
+      "sha256": "be310bada648d8b06cbafb60f4bc5315acc3c6eefeffe87197667585e7ba4015"
+    },
+    "replication/manuscript/references.tex": {
+      "bytes": 3659,
+      "sha256": "383ff575e3b97c01a8b8e3804934cf25a6189cfc72997f457ec9481be7237b70"
+    },
+    "replication/proof/Audit.lean": {
+      "bytes": 10481,
+      "sha256": "e85d1dba9121a9728c64e4548c51dd46f2015bcc87ac5427d181cec5cab1f47e"
+    },
+    "replication/proof/Tree.lean": {
+      "bytes": 7230,
+      "sha256": "954c3a9784424448e7abd82bb3ad09e9c2f236951effdb1a399af46d60498408"
+    },
+    "replication/replay.py": {
+      "bytes": 1252,
+      "sha256": "083bd3cae8b199867495e05068efda1f40dbf7b13f5c62f9065c957864533cfa"
+    },
+    "reproduce.py": {
+      "bytes": 2381,
+      "sha256": "94e47283580fa252209be7c30c729114ac831b83a2e310a52d1b69456b25605c"
+    }
+  },
+  "paper": "whose-reason-counts",
+  "title": "Whose Reason Counts? Auditing Legal Attribution with Unreliable Reports",
+  "version": "v1.0.0"
+}

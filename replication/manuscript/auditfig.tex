@@ -1,0 +1,29 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=.61cm,y=.59cm,font=\small\sffamily]
+\definecolor{deep}{HTML}{134056}
+\definecolor{cool}{HTML}{006E70}
+\definecolor{hot}{HTML}{993E21}
+\draw[deep!25] (0,0.12)--(11.1,0.12);
+\foreach \x/\y/\w in {1.5/1.76/AB,5.55/1.76/AC,9.6/1.76/BC}{
+  \node[draw=deep,rounded corners=2pt,fill=deep!6,minimum width=1.48cm,minimum height=.66cm,text=deep] at (\x,\y) {\bfseries \w};
+}
+\node[hot] at (1.5,.66) {1 (false)};
+\node[deep] at (5.55,.66) {1};
+\node[deep] at (9.6,.66) {0};
+\draw[->,very thick,cool] (9.6,.33)--(9.6,-.85);
+\node[text=deep,anchor=west] at (0,-.56) {$L=0,\ U=1$};
+\node[text=cool,anchor=east] at (8.92,-.56) {renew};
+\node[draw=cool,fill=cool!8,minimum width=1.48cm,rounded corners=2pt] at (9.6,-1.36) {\bfseries 0};
+\node[anchor=west,text=deep] at (0,-1.5) {history \ \ $1,1,0,\mathbf{0}$};
+\draw[deep!25] (0,-2.13)--(11.1,-2.13);
+\node[anchor=west,text=cool] at (0,-2.75) {\bfseries $L=U=0$};
+\node[anchor=east,text=cool] at (11.1,-2.75) {stop};
+\end{tikzpicture}
+\caption{One source, three pair checks, one permitted error. True field
+grades are $(1,0,1)$. Keeping both zeros certifies the minimum even
+though the false report on $AB$ survives.}
+\label{fig:renew}
+\figuretext{The minimum slot BC is renewed. Both zeros remain in the
+history, so the second order statistic falls to zero.}
+\end{figure}

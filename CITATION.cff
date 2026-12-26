@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this software distribution by title and version. Feldsparc maintains the distribution. The paper is a separate anonymous working draft."
+type: software
+title: "Whose Reason Counts? Replication materials for Auditing Legal Attribution with Unreliable Reports"
+authors:
+  - name: "Feldsparc"
+version: "1.0.0"
+repository-code: "https://github.com/Feldsparc/whose-reason-counts"
+license: MIT
